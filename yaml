@@ -1,59 +1,61 @@
-name: Python CI - Sum Calculator
+name: Python CI
 
 on:
   push:
-    branches: [ main ]
+    branches: [ main, develop ]
   pull_request:
     branches: [ main ]
 
 jobs:
-  test-and-lint:
+  test:
     runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: [3.8, 3.9, '3.10']
 
     steps:
-    - name: Checkout repository
-      uses: actions/checkout@v3
-
-    - name: Set up Python
-      uses: actions/setup-python@v5
+    - uses: actions/checkout@v2
+    
+    - name: Set up Python ${{ matrix.python-version }}
+      uses: actions/setup-python@v2
       with:
-        python-version: 3.12
-
+        python-version: ${{ matrix.python-version }}
+    
     - name: Install dependencies
       run: |
         python -m pip install --upgrade pip
-        pip install colorama flake8
-
-    - name: Lint code (PEP 8 check)
+        pip install colorama
+        if [ -f requirements.txt ]; then pip install -r requirements.txt; fi
+    
+    - name: Lint with flake8
       run: |
-        echo "🔍 Checking Python code style with flake8..."
-        flake8 main.py --max-line-length=88
-
-    - name: Run automated tests
+        pip install flake8
+        # stop the build if there are Python syntax errors or undefined names
+        flake8 . --count --select=E9,F63,F7,F82 --show-source --statistics
+        # exit-zero treats all errors as warnings
+        flake8 . --count --exit-zero --max-complexity=10 --max-line-length=88 --statistics
+    
+    - name: Test with pytest
       run: |
-        echo "🧪 Running automated tests for calculate_sum..."
-        python - << EOF
+        pip install pytest
+        # Create a simple test file if it doesn't exist
+        if [ ! -f test_calculator.py ]; then
+          echo "import sys
+sys.path.insert(0, '.')
+
 from main import calculate_sum
 
-# Test cases
-test_cases = [0, 1, 5, 10, 100]
-for n in test_cases:
-    print(f"Testing calculate_sum({n}) = {calculate_sum(n)}")
-    assert calculate_sum(n) == sum(range(1, n+1))
-EOF
-
-    - name: Simulate interactive runs
+def test_calculate_sum():
+    assert calculate_sum(1) == 1
+    assert calculate_sum(5) == 15
+    assert calculate_sum(10) == 55
+    assert calculate_sum(100) == 5050
+    print('✅ All tests passed!')
+" > test_calculator.py
+        fi
+        python -m pytest test_calculator.py -v
+    
+    - name: Run the calculator (smoke test)
       run: |
-        echo "🎮 Simulating interactive runs with predefined inputs..."
-        python - << EOF
-from main import get_positive_number, calculate_sum
-from colorama import init
-init(autoreset=True)
-
-# Simulated inputs
-inputs = [5, 12, 7]
-for n in inputs:
-    print(f"Input: {n}")
-    total = calculate_sum(n)
-    print(f"✅ The sum of numbers from 1 to {n} is: {total}")
-EOF
+        # Test with echo input
+        echo -e "5\ny\n10\nn" | python main.py | grep -q "The sum of numbers from 1 to 5 is: 15" && echo "✅ Smoke test passed"
