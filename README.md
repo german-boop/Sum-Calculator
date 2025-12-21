@@ -25,3 +25,14 @@ cd sum_calculator
 ```bash
 pip install colorama
 
+
+📂 sum_calculator/
+├── 📄 main.py
+├── 📄 README.md
+├── 📄 LICENSE
+├── 📄 .gitignore
+└── 📂 .github/
+    └── workflows/
+        └── python-ci.yml
+
+
