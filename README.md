@@ -4,6 +4,16 @@ A colorful Python terminal app to calculate the sum of numbers from 1 to n, with
 
 ---
 
+## 🎯 Project Goal
+
+This is a public repository created for **learning Python**, practicing **clean code (PEP 8)**, and making **first open-source contributions**.
+
+The main goal of this project is to demonstrate:
+- Writing clean and readable Python code
+- Input validation and user interaction
+- Using terminal styling with `colorama.`
+- Structuring a professional GitHub repository
+
 ## ✨ Features
 
 - ✅ Handles decimal numbers (rounds to nearest integer)  
