@@ -1,0 +1,419 @@
+# ============================================
+# Python Specific
+# ============================================
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.dylib
+
+# C extensions
+*.pyd
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+cover/
+
+# Translations
+*.mo
+*.pot
+
+# Django stuff:
+*.log
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+
+# Flask stuff:
+instance/
+.webassets-cache
+
+# Scrapy stuff:
+.scrapy
+
+# Sphinx documentation
+docs/_build/
+
+# PyBuilder
+.pybuilder/
+target/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# IPython
+profile_default/
+ipython_config.py
+
+# pyenv
+.python-version
+
+# pipenv
+Pipfile.lock
+
+# poetry
+poetry.lock
+
+# pdm
+.pdm.toml
+
+# PEP 582; used by e.g. github.com/David-OConnor/pyflow
+__pypackages__/
+
+# Celery stuff
+celerybeat-schedule
+celerybeat.pid
+
+# SageMath parsed files
+*.sage.py
+
+# Environments
+.env
+.venv
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# Spyder project settings
+.spyderproject
+.spyproject
+
+# Rope project settings
+.ropeproject
+
+# mkdocs documentation
+/site
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Pyre type checker
+.pyre/
+
+# pytype static type analyzer
+.pytype/
+
+# Cython debug symbols
+cython_debug/
+
+# ============================================
+# IDE Specific
+# ============================================
+
+# VS Code
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+*.code-workspace
+
+# PyCharm
+.idea/
+.idea/*
+*.iws
+*.iml
+*.ipr
+*.ids
+*/**/__pycache__/
+.idea/**/workspace.xml
+.idea/**/tasks.xml
+.idea/dictionaries
+.idea/shelf
+.idea/**/dataSources/
+.idea/**/dataSources.ids
+.idea/**/dataSources.xml
+.idea/**/dataSources.local.xml
+.idea/**/sqlDataSources.xml
+.idea/**/dynamic.xml
+.idea/**/uiDesigner.xml
+.idea/**/gradle.xml
+.idea/**/libraries
+*.ipynb
+__pycache__/
+
+# Eclipse
+.project
+.pydevproject
+.settings/
+
+# Sublime Text
+*.sublime-workspace
+*.sublime-project
+
+# Atom
+.remote-sync.json
+.atom/
+*.swap
+*.swo
+*~
+
+# Vim
+[._]*.s[a-w][a-z]
+[._]s[a-w][a-z]
+*.un~
+Session.vim
+.netrwhist
+*~
+
+# Emacs
+*~
+\#*
+.\#*
+
+# ============================================
+# Operating System Files
+# ============================================
+
+# macOS
+.DS_Store
+.DS_Store?
+.AppleDouble
+.LSOverride
+.AppleDB
+.AppleDesktop
+Network Trash Folder
+Temporary Items
+.apdisk
+.Spotlight-V100
+.Trashes
+.fseventsd
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+*.stackdump
+[Dd]esktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# Linux
+*~
+
+# ============================================
+# Project Specific
+# ============================================
+
+# Project data directories
+/data/
+!/data/.gitkeep
+
+# Exports directory
+/exports/
+!/exports/.gitkeep
+
+# Cache directories
+.cache/
+__pycache__/
+
+# Log files
+*.log
+logs/
+!logs/.gitkeep
+
+# Temporary files
+*.tmp
+*.temp
+tmp/
+temp/
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Docker
+*.dockerignore
+docker-compose.override.yml
+
+# Kubernetes
+kubeconfig
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Backup files
+*.bak
+*.backup
+*.old
+
+# Security files
+*.pem
+*.key
+*.crt
+*.csr
+
+# ============================================
+# Development Tools
+# ============================================
+
+# Coverage reports
+.coverage
+.coverage.*
+htmlcov/
+
+# Profiling data
+.prof
+*.prof
+
+# Mypy cache
+.mypy_cache/
+
+# Bandit security reports
+bandit.html
+
+# Black formatting cache
+.black_cache/
+
+# Ruff cache
+.ruff_cache/
+
+# Pylint
+.pylint.d/
+
+# Test results
+test-results/
+junit.xml
+test-report.xml
+
+# Performance results
+profile_results/
+benchmark_results/
+
+# ============================================
+# Build Artifacts
+# ============================================
+
+# Python package builds
+/dist/
+/build/
+/*.egg-info/
+
+# Documentation builds
+/docs/_build/
+/docs/_site/
+/site/
+
+# Sphinx
+docs/_build/
+docs/_static/
+docs/_templates/
+
+# MkDocs
+site/
+
+# ============================================
+# Dependency Management
+# ============================================
+
+# Pipenv
+Pipfile.lock
+
+# Poetry
+poetry.lock
+
+# PDM
+.pdm.toml
+.pdm-build/
+
+# Pip
+pip-wheel-metadata/
+
+# ============================================
+# Custom Project Files (Keep these)
+# ============================================
+
+# Keep empty directories
+!.gitkeep
+
+# Keep example files
+!.env.example
+!docker-compose.example.yml
+
+# Keep configuration templates
+!config/*.example
+!config/*.template
+
+# Keep documentation images
+!docs/images/
+
+# ============================================
+# Git Related
+# ============================================
+
+# Git ignore its own ignore rules
+!.gitignore
+
+# Git attributes
+.gitattributes
+
+# Git LFS
+.git-lfs/
+
+# ============================================
+# Special Cases
+# ============================================
+
+# Keep certain files in data directory
+!/data/input/
+!/data/input/.gitkeep
+!/data/output/.gitkeep
+
+# Keep certain files in exports directory
+!/exports/.gitkeep
+
+# Keep certain files in logs directory
+!/logs/.gitkeep
+
+# End of .gitignore
