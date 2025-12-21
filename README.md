@@ -1,6 +1,5 @@
 # 🎨 Sum Calculator
 
-![Uploading Pythons-sum-with-Examples_Watermarked.7d2beb99a606.jpg…]()
 
 A colorful Python terminal app to calculate the sum of numbers from 1 to n, with input validation and stylish output using `colorama`. Perfect for beginners and anyone who loves interactive terminal apps!
 
