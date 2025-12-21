@@ -1,0 +1,59 @@
+name: Python CI - Sum Calculator
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  test-and-lint:
+    runs-on: ubuntu-latest
+
+    steps:
+    - name: Checkout repository
+      uses: actions/checkout@v3
+
+    - name: Set up Python
+      uses: actions/setup-python@v5
+      with:
+        python-version: 3.12
+
+    - name: Install dependencies
+      run: |
+        python -m pip install --upgrade pip
+        pip install colorama flake8
+
+    - name: Lint code (PEP 8 check)
+      run: |
+        echo "🔍 Checking Python code style with flake8..."
+        flake8 main.py --max-line-length=88
+
+    - name: Run automated tests
+      run: |
+        echo "🧪 Running automated tests for calculate_sum..."
+        python - << EOF
+from main import calculate_sum
+
+# Test cases
+test_cases = [0, 1, 5, 10, 100]
+for n in test_cases:
+    print(f"Testing calculate_sum({n}) = {calculate_sum(n)}")
+    assert calculate_sum(n) == sum(range(1, n+1))
+EOF
+
+    - name: Simulate interactive runs
+      run: |
+        echo "🎮 Simulating interactive runs with predefined inputs..."
+        python - << EOF
+from main import get_positive_number, calculate_sum
+from colorama import init
+init(autoreset=True)
+
+# Simulated inputs
+inputs = [5, 12, 7]
+for n in inputs:
+    print(f"Input: {n}")
+    total = calculate_sum(n)
+    print(f"✅ The sum of numbers from 1 to {n} is: {total}")
+EOF
