@@ -24,7 +24,9 @@ cd sum_calculator
 ### 2. Install Dependencies
 ```bash
 pip install colorama
+pip install -r requirements.txt
 
+# 📂 Project Structure
 
 📂 sum_calculator/
 ├── 📄 main.py
@@ -34,5 +36,13 @@ pip install colorama
 └── 📂 .github/
     └── workflows/
         └── python-ci.yml
+
+> This section shows the main files and folders of the project.  
+> - `main.py` → The main Python script (PEP 8 compliant)  
+> - `README.md` → Project documentation  
+> - `LICENSE` → MIT License file  
+> - `.gitignore` → Files and folders to ignore in Git  
+> - `.github/workflows/python-ci.yml` → GitHub Actions CI workflow
+
 
 
