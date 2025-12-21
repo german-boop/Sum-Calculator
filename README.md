@@ -20,3 +20,7 @@ A **colorful Python terminal app** to calculate the sum of numbers from 1 to n, 
 ```bash
 git clone https://github.com/username/sum_calculator.git
 cd sum_calculator
+
+### 2. Install Dependencies
+```bash
+pip install colorama
