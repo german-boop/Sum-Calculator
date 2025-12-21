@@ -44,5 +44,29 @@ pip install -r requirements.txt
 > - `.gitignore` → Files and folders to ignore in Git  
 > - `.github/workflows/python-ci.yml` → GitHub Actions CI workflow
 
+# ⚙️ .gitignore
+This project includes a .gitignore file to exclude unnecessary files and folders from Git tracking.
+It helps keep the repository clean and avoids committing temporary files, bytecode, virtual environments, or IDE configurations.
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+.venv/
+venv/
+
+# IDEs
+.vscode/
+.idea/
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# OS files
+.DS_Store
+Thumbs.db
+
+
 
 
